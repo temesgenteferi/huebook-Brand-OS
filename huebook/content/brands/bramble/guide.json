@@ -1,0 +1,264 @@
+{
+  "slug": "bramble",
+  "name": "Bramble",
+  "tagline": "Plants that settle in.",
+  "description": "Bramble is a neighbourhood plant shop and nursery. We grow hardy houseplants, pot them in clay, and help people keep them alive. Bramble is a sample brand made to show Huebook.",
+  "updated": "2026-12-08",
+  "contact": "brand@bramble.example",
+  "theme": {
+    "layout": "editorial",
+    "paper": "linen",
+    "ink": "bark",
+    "accent": "fern",
+    "onAccent": "linen",
+    "headingFont": "fraunces",
+    "bodyFont": "dm-sans",
+    "symbol": "symbol.svg"
+  },
+  "tokens": {
+    "colors": [
+      { "id": "fern", "name": "Fern", "hex": "#2F5D46", "role": "primary", "usage": "Our signature green. Headers, buttons, the shop sign." },
+      { "id": "clay", "name": "Clay", "hex": "#D9774B", "role": "accent", "usage": "The pot color. One highlight at a time: a price, a tag, a 'new' badge." },
+      { "id": "linen", "name": "Linen", "hex": "#F5F0E6", "role": "paper", "usage": "Our paper. Most backgrounds." },
+      { "id": "bark", "name": "Bark", "hex": "#2B231D", "role": "ink", "usage": "Our ink. Body text and fine lines." },
+      { "id": "sage", "name": "Sage", "hex": "#A9BFA2", "role": "support", "usage": "Soft panels and illustrations. Never for text." }
+    ],
+    "typefaces": [
+      {
+        "id": "fraunces",
+        "name": "Fraunces",
+        "source": { "type": "google", "family": "Fraunces", "weights": [500, 600], "italic": true },
+        "fallback": "Georgia, serif",
+        "usage": "Headlines and the wordmark. Set it at 600, with a little negative tracking."
+      },
+      {
+        "id": "dm-sans",
+        "name": "DM Sans",
+        "source": { "type": "google", "family": "DM Sans", "weights": [400, 500, 700] },
+        "fallback": "system-ui, sans-serif",
+        "usage": "Everything you read: body copy, labels, plant care cards, buttons."
+      }
+    ],
+    "typeStyles": [
+      { "id": "display", "name": "Display", "typeface": "fraunces", "size": 56, "lineHeight": 1.05, "tracking": -2, "weight": 600, "sample": "Plants that settle in" },
+      { "id": "heading", "name": "Heading", "typeface": "fraunces", "size": 36, "lineHeight": 1.1, "tracking": -1, "weight": 600, "sample": "Low light, no problem" },
+      { "id": "subheading", "name": "Subheading", "typeface": "dm-sans", "size": 22, "lineHeight": 1.3, "tracking": 0, "weight": 500, "sample": "Water every ten days in winter" },
+      { "id": "body", "name": "Body", "typeface": "dm-sans", "size": 17, "lineHeight": 1.55, "tracking": 0, "weight": 400, "sample": "Our snake plants are grown in the back greenhouse and potted by hand in local clay." },
+      { "id": "caption", "name": "Caption", "typeface": "dm-sans", "size": 13, "lineHeight": 1.4, "tracking": 1, "weight": 500, "sample": "Grown in-house · 18 cm pot" }
+    ],
+    "logos": [
+      { "id": "lockup", "name": "Lockup", "file": "lockup.svg", "background": "linen", "usage": "The main logo. Use it first, wherever there is room." },
+      { "id": "lockup-reverse", "name": "Lockup, reverse", "file": "lockup-reverse.svg", "background": "fern", "usage": "On Fern or on dark photos." },
+      { "id": "symbol", "name": "Symbol", "file": "symbol.svg", "background": "linen", "usage": "Small spaces where the name is already known: plant tags, the app icon, stickers." }
+    ]
+  },
+  "rules": {
+    "colorPairs": [
+      { "background": "linen", "foreground": "bark", "usage": "Default for all text." },
+      { "background": "linen", "foreground": "fern", "usage": "Headlines and links." },
+      { "background": "fern", "foreground": "linen", "usage": "Buttons, headers, the shop sign." },
+      { "background": "clay", "foreground": "bark", "usage": "Badges and price tags." },
+      { "background": "sage", "foreground": "bark", "usage": "Care-card panels." }
+    ],
+    "logo": {
+      "minWidthPx": 96,
+      "clearspace": "Keep a gap the height of the leaf on every side.",
+      "never": [
+        "Redraw, stretch or rotate the logo.",
+        "Set the logo in Clay or Sage.",
+        "Place the logo on a busy part of a photo."
+      ]
+    },
+    "voice": {
+      "avoid": [
+        { "word": "plant parent", "instead": "you" },
+        { "word": "unleash" },
+        { "word": "curated", "instead": "chosen" },
+        { "word": "premium", "instead": "name the material" },
+        { "word": "game-changer" }
+      ],
+      "prefer": ["hardy", "clay pot", "grown here", "bright, indirect light"]
+    }
+  },
+  "chapters": [
+    {
+      "slug": "introduction",
+      "title": "Introduction",
+      "summary": "Who Bramble is and how to use this guide.",
+      "sections": [
+        {
+          "id": "overview",
+          "title": "Overview",
+          "blocks": [
+            { "type": "text", "body": "Bramble grows hardy houseplants in a small greenhouse behind the shop, pots them in clay and sends them home with a care card written by the person who grew them.\n\nThis guide is everything you need to make something that feels like Bramble: a shelf tag, a post, a delivery box or a web page." }
+          ]
+        },
+        {
+          "id": "what-we-believe",
+          "title": "What we believe",
+          "intro": "Three ideas sit behind every plant we sell.",
+          "blocks": [
+            {
+              "type": "principles",
+              "items": [
+                { "title": "Grown, not shipped in", "body": "Most of our plants start in our greenhouse. We know how they were raised, so we can tell you how to keep them." },
+                { "title": "Keep it alive", "body": "A plant isn't sold until it is thriving at home. Care help is free, forever." },
+                { "title": "Plain and warm", "body": "Clay, linen, a green you can trust. Nothing glossy, nothing shouting." }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "using-this-guide",
+          "title": "Using this guide",
+          "blocks": [
+            { "type": "text", "body": "Pick your role at the top of the page. Designers see logo, color and type. Writers see voice and words. Developers get tokens they can paste straight into code.\n\nEverything here is generated from one source, so it is always the latest. Take files from this guide, not from an old folder." }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "logo",
+      "title": "Logo",
+      "summary": "A leaf beside our name, set in Fraunces.",
+      "sections": [
+        {
+          "id": "our-logo",
+          "title": "Our logo",
+          "intro": "The leaf is a single brushstroke with a vein through it. Use the lockup wherever there is room.",
+          "roles": ["designer", "developer"],
+          "blocks": [{ "type": "logos" }]
+        },
+        {
+          "id": "logo-rules",
+          "title": "Size and space",
+          "roles": ["designer"],
+          "blocks": [{ "type": "logoRules" }]
+        }
+      ]
+    },
+    {
+      "slug": "color",
+      "title": "Color",
+      "summary": "Fern leads. Linen and Bark carry the page. Clay is the one thing to notice.",
+      "sections": [
+        {
+          "id": "palette",
+          "title": "Palette",
+          "intro": "Five colors, all taken from the shop itself: the leaves, the pots, the linen bags and the bark mulch.",
+          "roles": ["designer", "developer"],
+          "blocks": [{ "type": "palette" }]
+        },
+        {
+          "id": "pairings",
+          "title": "Pairings",
+          "intro": "Only set text in these combinations. Contrast is worked out from the colors, so it updates if a color changes.",
+          "roles": ["designer", "developer"],
+          "blocks": [{ "type": "colorPairs" }]
+        }
+      ]
+    },
+    {
+      "slug": "typography",
+      "title": "Typography",
+      "summary": "Fraunces for headlines, DM Sans for everything you read.",
+      "sections": [
+        {
+          "id": "typefaces",
+          "title": "Typefaces",
+          "roles": ["designer", "developer"],
+          "blocks": [
+            { "type": "typeSpecimen", "typefaceId": "fraunces", "sample": "Hardy, happy, home." },
+            { "type": "typeSpecimen", "typefaceId": "dm-sans", "sample": "Bright, indirect light. Water when the top inch is dry." }
+          ]
+        },
+        {
+          "id": "type-scale",
+          "title": "Type scale",
+          "intro": "Five steps cover the web, tags and print. Use these sizes and nothing in between.",
+          "roles": ["designer", "developer"],
+          "blocks": [{ "type": "typeScale" }]
+        }
+      ]
+    },
+    {
+      "slug": "voice",
+      "title": "Voice",
+      "summary": "We talk like the person who grew your plant.",
+      "sections": [
+        {
+          "id": "personality",
+          "title": "Personality",
+          "roles": ["writer"],
+          "blocks": [
+            {
+              "type": "voice",
+              "traits": [
+                { "name": "Neighbourly", "body": "We write to one person, like we're chatting over the counter.", "is": ["Friendly", "Plain", "Helpful"], "isNot": ["Cutesy", "Salesy", "Overfamiliar"] },
+                { "name": "Grounded", "body": "We name the plant, the pot and the light. Real detail beats adjectives.", "is": ["Specific", "Practical", "Honest"], "isNot": ["Vague", "Hyped", "Jargon-heavy"] },
+                { "name": "Patient", "body": "Plants die sometimes. We never blame, we help.", "is": ["Calm", "Encouraging", "Clear"], "isNot": ["Preachy", "Anxious", "Bossy"] }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "words",
+          "title": "Words we use",
+          "intro": "These lists are rules, not suggestions. They're stored as data, so tools and AI can follow them too.",
+          "roles": ["writer"],
+          "blocks": [{ "type": "wordList" }]
+        },
+        {
+          "id": "examples",
+          "title": "In practice",
+          "roles": ["writer"],
+          "blocks": [
+            {
+              "type": "doDont",
+              "items": [
+                { "topic": "Headline", "do": "Plants that settle in.", "dont": "Unleash your inner plant parent!" },
+                { "topic": "Button", "do": "Add to basket", "dont": "Grab yours now" },
+                { "topic": "Care tip", "do": "Water when the top inch of soil is dry.", "dont": "Water regularly for best results." },
+                { "topic": "Out of stock", "do": "Sold out. New pothos are rooting now, back in two weeks.", "dont": "Oops! This item is unavailable." }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "develop",
+      "title": "Develop",
+      "summary": "Tokens and files for code and AI tools.",
+      "sections": [
+        {
+          "id": "tokens",
+          "title": "Design tokens",
+          "intro": "Copy these into your project. They're generated from this guide on every publish.",
+          "roles": ["developer"],
+          "blocks": [{ "type": "tokens" }]
+        },
+        {
+          "id": "ai",
+          "title": "For AI tools",
+          "roles": ["developer", "writer"],
+          "blocks": [
+            { "type": "text", "body": "Give your AI tool the brand file, brand.md. You'll find it in Downloads and at the bottom of every page. It lists every color, typeface, logo file and rule in this guide, written for a machine to follow." }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "downloads",
+      "title": "Downloads",
+      "summary": "Every file, always the latest.",
+      "sections": [
+        {
+          "id": "files",
+          "title": "Files",
+          "blocks": [{ "type": "downloads" }]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+/*
+ * Huebook's own chrome uses the --hb-* defaults below.
+ * Inside a guide, the brand layout overrides them with the brand's tokens,
+ * so every guide "wears" its own brand.
+ */
+:root {
+  --hb-paper: #fafaf9;
+  --hb-ink: #1c1917;
+  --hb-accent: #4f46e5;
+  --hb-on-accent: #ffffff;
+  --hb-heading: var(--font-geist-sans), system-ui, sans-serif;
+  --hb-body: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .hb-app {
+    --hb-paper: #111110;
+    --hb-ink: #f5f5f4;
+    --hb-accent: #a5b4fc;
+    --hb-on-accent: #111110;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--hb-paper);
+  --color-ink: var(--hb-ink);
+  --color-accent: var(--hb-accent);
+  --color-on-accent: var(--hb-on-accent);
+  --color-muted: color-mix(in oklab, var(--hb-ink) 64%, var(--hb-paper));
+  --color-line: color-mix(in oklab, var(--hb-ink) 14%, var(--hb-paper));
+  --color-surface: color-mix(in oklab, var(--hb-ink) 4%, var(--hb-paper));
+  --font-heading: var(--hb-heading);
+  --font-body: var(--hb-body);
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+body {
+  background: var(--hb-paper);
+  color: var(--hb-ink);
+  font-family: var(--hb-body);
+}
+
+html {
+  scroll-padding-top: 8rem;
+}
+
+/* ---------- Role views ----------
+ * Elements carry data-roles="designer developer". When a role is picked,
+ * anything not tagged for it is hidden. Untagged elements are for everyone.
+ */
+html[data-role="designer"] [data-roles]:not([data-roles~="designer"]),
+html[data-role="writer"] [data-roles]:not([data-roles~="writer"]),
+html[data-role="developer"] [data-roles]:not([data-roles~="developer"]) {
+  display: none !important;
+}
+
+/* "Nothing here for your role" notice, shown only for roles a chapter lacks. */
+[data-empty-for] {
+  display: none;
+}
+html[data-role="designer"] [data-empty-for~="designer"],
+html[data-role="writer"] [data-empty-for~="writer"],
+html[data-role="developer"] [data-empty-for~="developer"] {
+  display: block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hb-rise {
+    animation: hb-rise 420ms cubic-bezier(0.2, 0.7, 0.1, 1) both;
+  }
+  @keyframes hb-rise {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+}

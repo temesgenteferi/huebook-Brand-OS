@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "huebook-dev", "runtimeExecutable": "npm", "runtimeArgs": ["--prefix", "huebook", "run", "dev"], "port": 3000 }
+  ]
+}
